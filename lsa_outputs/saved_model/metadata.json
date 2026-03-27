@@ -1,0 +1,26 @@
+{
+  "classifier": "LogisticRegression",
+  "best_r": 200,
+  "cv_accuracy": 98.2584,
+  "test_accuracy": 98.8764,
+  "tfidf_params": {
+    "sublinear_tf": true,
+    "ngram_range": [
+      1,
+      1
+    ],
+    "min_df": 3,
+    "max_features": 5000,
+    "max_df": 0.95
+  },
+  "categories": [
+    "business",
+    "entertainment",
+    "politics",
+    "sport",
+    "tech"
+  ],
+  "vocab_size": 5000,
+  "thresh_80pct": 1,
+  "thresh_90pct": 1
+}
